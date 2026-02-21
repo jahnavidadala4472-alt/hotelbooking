@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hotelbooking | Services</title>
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f0f6fc; color: #1e1e1e; font-family: 'Segoe UI', Roboto, system-ui, sans-serif; line-height: 1.6; }
+    h1, h2, h3, h4, .page-title, .logo, .nav-links a { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; font-weight: 600; }
+    .navbar { background: #0a1c2e; color: white; padding: 1rem 5%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,20,40,0.5); position: sticky; top: 0; z-index: 10; }
+    .logo { font-size: 2.2rem; letter-spacing: 1px; color: white; }
+    .logo span { font-weight: 400; color: #b0d4f0; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 1.8rem; }
+    .nav-links a { color: white; text-decoration: none; padding: 0.5rem 0; border-bottom: 2px solid transparent; transition: 0.2s; font-size: 1.1rem; }
+    .nav-links a:hover { border-bottom-color: #ffffff; color: #d4eaff; }
+    .page-container { max-width: 1300px; margin: 2.5rem auto; padding: 0 5%; }
+    .page-card { background: white; border-radius: 28px; padding: 2.2rem 2.8rem; margin-bottom: 3rem; box-shadow: 0 16px 32px rgba(0, 30, 60, 0.12); border: 1px solid #cbdbe9; }
+    .page-title { font-size: 2.4rem; font-weight: 700; border-left: 8px solid #0f2f4f; padding-left: 1.5rem; margin-bottom: 2rem; color: #0a1c2e; }
+    .page-title i { color: #1f4b75; margin-right: 1rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2,1fr); grid-gap: 2rem; margin-top: 2rem; }
+    .service-detailed-card { background: #f2f7fd; border-radius: 28px; padding: 1.8rem; border: 1px solid #bed3e8; transition: 0.15s; display: flex; flex-direction: column; height: 100%; }
+    .service-detailed-card:hover { background: white; box-shadow: 0 12px 24px rgba(0,40,70,0.1); }
+    .service-icon { font-size: 2.8rem; color: #0a1c2e; margin-bottom: 0.8rem; }
+    .service-title { font-size: 1.8rem; font-weight: 700; color: #0a1c2e; margin-bottom: 0.8rem; }
+    .service-desc { font-size: 1rem; color: #1e3b4f; margin-bottom: 1.2rem; flex-grow: 1; }
+    .real-image { width: 100%; height: 160px; object-fit: cover; border-radius: 20px; border: 3px solid white; box-shadow: 0 8px 18px rgba(0,0,0,0.15); margin-bottom: 1rem; }
+    @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } .navbar { flex-direction: column; gap: 0.8rem; } }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"><span>hotel</span> booking</div>
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="booking.html">Booking</a>
+      <a href="management.html">Management</a>
+      <a href="services.html">Services</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="events.html">Events</a>
+      <a href="nearby.html">Nearby</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+  <main class="page-container">
+    <section class="page-card">
+      <h2 class="page-title"><i class="fas fa-concierge-bell"></i> Our services</h2>
+      <div class="grid-2">
+        <div class="service-detailed-card"><i class="fas fa-utensils service-icon"></i><div class="service-title">Restaurant</div><img class="real-image" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop" alt="Restaurant"><div class="service-desc">Cliffside fine dining with ocean view. Breakfast 7–11am, dinner 6–10pm. Chef's tasting menu available.</div></div>
+        <div class="service-detailed-card"><i class="fas fa-broom service-icon"></i><div class="service-title">Housekeeping</div><img class="real-image" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&h=400&fit=crop" alt="Housekeeping"><div class="service-desc">Twice-daily service, eco-friendly products, same-day laundry, turndown with chocolates.</div></div>
+        <div class="service-detailed-card"><i class="fas fa-wifi service-icon"></i><div class="service-title">Free WiFi</div><img class="real-image" src="https://images.unsplash.com/photo-1584433144859-1fc3ab64a957?w=600&h=400&fit=crop" alt="WiFi"><div class="service-desc">Gigabit fiber throughout hotel, no bandwidth limits, secure and free for guests.</div></div>
+        <div class="service-detailed-card"><i class="fas fa-blender service-icon"></i><div class="service-title">Room appliances</div><img class="real-image" src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&h=400&fit=crop" alt="Room appliances"><div class="service-desc">55" smart TV, Nespresso, minibar, Dyson fan, illy coffee maker in suites.</div></div>
+        <div class="service-detailed-card"><i class="fas fa-car service-icon"></i><div class="service-title">Vehicle services</div><img class="real-image" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=400&fit=crop" alt="Car service"><div class="service-desc">Valet parking, EV charging, airport transfers, luxury car rentals, yacht charters.</div></div>
+        <div class="service-detailed-card"><i class="fas fa-swimmer service-icon"></i><div class="service-title">Pool & wellness</div><img class="real-image" src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=600&h=400&fit=crop" alt="Pool"><div class="service-desc">Heated infinity pool, hydrotherapy, sauna, steam room. Poolside service daily.</div></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hotelbooking | Management</title>
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f0f6fc; color: #1e1e1e; font-family: 'Segoe UI', Roboto, system-ui, sans-serif; line-height: 1.6; }
+    h1, h2, h3, h4, .page-title, .logo, .nav-links a { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; font-weight: 600; }
+    .navbar { background: #0a1c2e; color: white; padding: 1rem 5%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,20,40,0.5); position: sticky; top: 0; z-index: 10; }
+    .logo { font-size: 2.2rem; letter-spacing: 1px; color: white; }
+    .logo span { font-weight: 400; color: #b0d4f0; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 1.8rem; }
+    .nav-links a { color: white; text-decoration: none; padding: 0.5rem 0; border-bottom: 2px solid transparent; transition: 0.2s; font-size: 1.1rem; }
+    .nav-links a:hover { border-bottom-color: #ffffff; color: #d4eaff; }
+    .page-container { max-width: 1300px; margin: 2.5rem auto; padding: 0 5%; }
+    .page-card { background: white; border-radius: 28px; padding: 2.2rem 2.8rem; margin-bottom: 3rem; box-shadow: 0 16px 32px rgba(0, 30, 60, 0.12); border: 1px solid #cbdbe9; }
+    .page-title { font-size: 2.4rem; font-weight: 700; border-left: 8px solid #0f2f4f; padding-left: 1.5rem; margin-bottom: 2rem; color: #0a1c2e; }
+    .page-title i { color: #1f4b75; margin-right: 1rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); grid-gap: 2rem; margin-top: 2rem; }
+    .staff-card { background: #e1edf7; border-radius: 28px; padding: 1.8rem; border: 1px solid #a0c2db; }
+    .staff-name { font-size: 1.6rem; font-weight: 700; color: #0a1c2e; }
+    .staff-contact { display: flex; align-items: center; gap: 0.8rem; margin: 0.5rem 0; }
+    .fa-3x { margin-bottom: 0.5rem; color: #0f2f4f; }
+    @media (max-width: 900px) { .grid-3 { grid-template-columns: 1fr; } .navbar { flex-direction: column; gap: 0.8rem; } }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"><span>GRAND</span> HOTEL</div>
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="booking.html">Booking</a>
+      <a href="management.html">Management</a>
+      <a href="services.html">Services</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="events.html">Events</a>
+      <a href="nearby.html">Nearby</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+  <main class="page-container">
+    <section class="page-card">
+      <h2 class="page-title"><i class="fas fa-anchor"></i> Management & key personnel</h2>
+      <div class="grid-3">
+        <div class="staff-card"><i class="fas fa-user-tie fa-3x"></i><div class="staff-name">Helena Blackwood</div><div>General Manager</div><div class="staff-contact"><i class="fas fa-phone-alt"></i> +1 (888) 297-1001</div><div class="staff-contact"><i class="fas fa-envelope"></i> h.blackwood@grandhotel.com</div></div>
+        <div class="staff-card"><i class="fas fa-utensils fa-3x"></i><div class="staff-name">Naomi Blue</div><div>Executive Chef</div><div class="staff-contact"><i class="fas fa-phone-alt"></i> +1 (888) 297-1002</div><div class="staff-contact"><i class="fas fa-envelope"></i> n.blue@grandhotel.com</div></div>
+        <div class="staff-card"><i class="fas fa-hard-hat fa-3x"></i><div class="staff-name">James Kerr</div><div>Ops Director</div><div class="staff-contact"><i class="fas fa-phone-alt"></i> +1 (888) 297-1003</div></div>
+        <div class="staff-card"><i class="fas fa-hand-sparkles fa-3x"></i><div class="staff-name">Eliza Stone</div><div>Housekeeping Mgr</div><div class="staff-contact"><i class="fas fa-phone-alt"></i> +1 (888) 297-1004</div></div>
+        <div class="staff-card"><i class="fas fa-calendar-check fa-3x"></i><div class="staff-name">Marcus Cole</div><div>Events Manager</div><div class="staff-contact"><i class="fas fa-phone-alt"></i> +1 (888) 297-1005</div></div>
+        <div class="staff-card"><i class="fas fa-user-md fa-3x"></i><div class="staff-name">Dr. Anjali Roy</div><div>Guest Experience</div><div class="staff-contact"><i class="fas fa-phone-alt"></i> +1 (888) 297-1006</div></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
